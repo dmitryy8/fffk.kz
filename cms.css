@@ -140,7 +140,7 @@ h3.cms-h { font-size: clamp(1.1rem, 1.8vw, 1.3rem); margin-top: 10px; }
 .cms-img.a-left { margin-right: auto; } .cms-img.a-center { margin-inline: auto; } .cms-img.a-right { margin-left: auto; }
 .cms-cap {
     margin-top: 9px;
-    color: var(--text-light, #888888);
+    color: var(--text-gray, #666666);
     font-size: 0.86rem;
     line-height: 1.45;
     text-align: center;
@@ -211,14 +211,15 @@ h3.cms-h { font-size: clamp(1.1rem, 1.8vw, 1.3rem); margin-top: 10px; }
     background: var(--gradient-1, linear-gradient(135deg, #0b63b7, #2b78b9)); color: #ffffff;
     font-weight: 800; font-size: 0.82rem; letter-spacing: 0.03em;
 }
-.cms-file-ic.pdf { background: linear-gradient(135deg, #d9363e, #f0707a); }
-.cms-file-ic.doc, .cms-file-ic.docx { background: linear-gradient(135deg, #2b6cb0, #4f94dd); }
-.cms-file-ic.xls, .cms-file-ic.xlsx, .cms-file-ic.csv { background: linear-gradient(135deg, #1f8a4c, #43b374); }
-.cms-file-ic.ppt, .cms-file-ic.pptx { background: linear-gradient(135deg, #d9692f, #f19a62); }
-.cms-file-ic.zip, .cms-file-ic.rar { background: linear-gradient(135deg, #5b6b7d, #8697a8); }
+/* белая подпись на иконке должна читаться: оба конца градиента тёмные (контраст от 4.5:1) */
+.cms-file-ic.pdf { background: linear-gradient(135deg, #b52a31, #d9363e); }
+.cms-file-ic.doc, .cms-file-ic.docx { background: linear-gradient(135deg, #1d5a9e, #2b6cb0); }
+.cms-file-ic.xls, .cms-file-ic.xlsx, .cms-file-ic.csv { background: linear-gradient(135deg, #146336, #187a42); }
+.cms-file-ic.ppt, .cms-file-ic.pptx { background: linear-gradient(135deg, #8f3f12, #a84d1a); }
+.cms-file-ic.zip, .cms-file-ic.rar { background: linear-gradient(135deg, #44546a, #5b6b7d); }
 .cms-file-main { flex: 1; min-width: 0; }
 .cms-file-title { font-weight: 700; font-size: 1.04rem; line-height: 1.35; overflow-wrap: anywhere; }
-.cms-file-meta { margin-top: 3px; color: var(--text-light, #888888); font-size: 0.82rem; }
+.cms-file-meta { margin-top: 3px; color: var(--text-gray, #666666); font-size: 0.82rem; }
 .cms-file .btn { flex: none; margin: 0; white-space: nowrap; }
 .cms-pdf { display: block; width: 100%; height: min(82vh, 900px); border: 1px solid var(--border-color, rgba(11, 99, 183, 0.18)); border-radius: 14px; background: #f3f6fa; }
 @media (max-width: 560px) {
@@ -280,7 +281,7 @@ h3.cms-h { font-size: clamp(1.1rem, 1.8vw, 1.3rem); margin-top: 10px; }
 
 /* ---------- Карточки в лентах ---------- */
 .cms-card .cms-badge {
-    display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 999px;
+    display: inline-block; margin-left: 8px; padding: 4px 11px; line-height: 1.2; border-radius: 999px;
     background: rgba(11, 99, 183, 0.1); color: var(--primary-color, #0b63b7);
     font-size: 11px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; vertical-align: 1px;
 }
