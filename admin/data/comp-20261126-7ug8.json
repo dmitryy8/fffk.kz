@@ -1,0 +1,492 @@
+{
+  "v": 1,
+  "id": "comp-20261126-7ug8",
+  "type": "competition",
+  "status": "published",
+  "slug": "alash-winter-cup-2027",
+  "date": "2026-11-26",
+  "createdAt": "2026-11-26T16:01:01.667Z",
+  "updatedAt": "2026-11-26T16:01:03.021Z",
+  "publishedAt": "2026-11-26T16:01:03.021Z",
+  "title": {
+    "ru": "ALASH WINTER CUP 2027",
+    "kz": "ALASH WINTER CUP 2027",
+    "en": "ALASH WINTER CUP 2027"
+  },
+  "summary": {
+    "ru": "Международный турнир по функциональному многоборью: 23–24 января 2027 года в Астане. 9 соревновательных категорий, борьба за титул.",
+    "kz": "Функционалдық көпсайыс бойынша халықаралық турнир: 2027 жылғы 23–24 қаңтарда Астанада. 9 жарыс санаты, титул үшін күрес.",
+    "en": "An international functional fitness tournament on January 23–24, 2027 in Astana. 9 competition categories and a fight for the title."
+  },
+  "cover": {
+    "full": "/images/cms/comp-20261126-7ug8/cover-dufp.webp",
+    "card": "/images/cms/comp-20261126-7ug8/cover-card-dufp.webp",
+    "w": 853,
+    "h": 1280,
+    "cw": 720,
+    "ch": 480,
+    "focus": {
+      "x": 50,
+      "y": 40
+    }
+  },
+  "blocks": [
+    {
+      "id": "b01",
+      "type": "callout",
+      "style": "blue",
+      "align": "center",
+      "html": {
+        "ru": "<p><b>ЗИМА. СИЛА. ХАРАКТЕР. БОРЬБА ЗА ТИТУЛ.</b></p><p>23–24 января 2027 года · Астана, Казахстан</p>",
+        "kz": "<p><b>ҚЫС. КҮШ. МІНЕЗ. ТИТУЛ ҮШІН КҮРЕС.</b></p><p>2027 жылғы 23–24 қаңтар · Астана, Қазақстан</p>",
+        "en": "<p><b>WINTER. STRENGTH. CHARACTER. THE FIGHT FOR THE TITLE.</b></p><p>January 23–24, 2027 · Astana, Kazakhstan</p>"
+      }
+    },
+    {
+      "id": "b02",
+      "type": "text",
+      "html": {
+        "ru": "<p><b>ALASH WINTER CUP 2027</b> — международный турнир по функциональному многоборью, который объединит сильнейших атлетов, команды и спортивные сообщества.</p><p>В течение двух соревновательных дней участников и зрителей ждут напряжённая борьба, зрелищные испытания, высокие спортивные результаты и атмосфера настоящего спортивного единства.</p><p>ALASH WINTER CUP — это больше, чем соревнования. Это проверка силы, выносливости, дисциплины и характера. Возможность продемонстрировать уровень подготовки, побороться за титул и стать частью большого спортивного события.</p><p><b>ONE TEAM. ONE FAMILY.</b></p>",
+        "kz": "<p><b>ALASH WINTER CUP 2027</b> — ең мықты атлеттерді, командалар мен спорттық қауымдастықтарды біріктіретін функционалдық көпсайыс бойынша халықаралық турнир.</p><p>Екі жарыс күні бойы қатысушылар мен көрермендерді қызу күрес, көрнекі сынақтар, жоғары спорттық нәтижелер және нағыз спорттық бірліктің атмосферасы күтіп тұр.</p><p>ALASH WINTER CUP — жай жарыс қана емес. Бұл — күштің, төзімділіктің, тәртіптің және мінездің сынағы. Дайындық деңгейіңізді көрсетуге, титул үшін күресуге және ірі спорттық оқиғаның бір бөлігі болуға мүмкіндік.</p><p><b>ONE TEAM. ONE FAMILY.</b></p>",
+        "en": "<p><b>ALASH WINTER CUP 2027</b> is an international functional fitness tournament that will bring together the strongest athletes, teams and sports communities.</p><p>Over two days of competition, participants and spectators can expect intense competition, spectacular challenges, outstanding athletic results and an atmosphere of true sporting unity.</p><p>ALASH WINTER CUP is more than a competition. It is a test of strength, endurance, discipline and character — a chance to show your level of preparation, compete for the title and become part of a major sporting event.</p><p><b>ONE TEAM. ONE FAMILY.</b></p>"
+      }
+    },
+    {
+      "id": "b03",
+      "type": "heading",
+      "level": 2,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "Место проведения",
+        "kz": "Өтетін орны",
+        "en": "Venue"
+      }
+    },
+    {
+      "id": "b04",
+      "type": "image",
+      "src": "/images/cms/comp-20261126-7ug8/5190437771171011716-gxkf.webp",
+      "th": "/images/cms/comp-20261126-7ug8/5190437771171011716-gxkf.webp",
+      "w": 1199,
+      "h": 1312,
+      "size": 75,
+      "align": "center",
+      "round": true,
+      "link": "",
+      "caption": {
+        "ru": "Казахский национальный университет спорта (КНУС), Астана, шоссе Қарқаралы, 15",
+        "kz": "Қазақ ұлттық спорт университеті, Астана, Қарқаралы тас жолы, 15",
+        "en": "Kazakh National University of Sports (KNUS), Astana, Karkaraly Highway, 15"
+      }
+    },
+    {
+      "id": "b05",
+      "type": "heading",
+      "level": 2,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "Что вас ждёт?",
+        "kz": "Сізді не күтіп тұр?",
+        "en": "What to expect"
+      }
+    },
+    {
+      "id": "b06",
+      "type": "image",
+      "src": "/images/cms/comp-20261126-7ug8/5201707280024414478-tdrb.webp",
+      "th": "/images/cms/comp-20261126-7ug8/5201707280024414478-tdrb.webp",
+      "w": 1199,
+      "h": 1312,
+      "size": 75,
+      "align": "center",
+      "round": true,
+      "link": "",
+      "caption": {
+        "ru": "60 минут работы и 3 блока: выносливость, сила, кондиция",
+        "kz": "60 минут жұмыс және 3 блок: төзімділік, күш, кондиция",
+        "en": "60 minutes of work and 3 blocks: endurance, strength, conditioning"
+      }
+    },
+    {
+      "id": "b07",
+      "type": "heading",
+      "level": 2,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "Положение о соревновании",
+        "kz": "Жарыс туралы ереже",
+        "en": "Competition regulations"
+      }
+    },
+    {
+      "id": "b08",
+      "type": "file",
+      "files": [
+        {
+          "src": "/files/cms/comp-20261126-7ug8/polozhenie-alash-winter-cup-2027-a52l.docx",
+          "name": "Положение ALASH WINTER CUP 2027.docx",
+          "ext": "docx",
+          "size": 3648967,
+          "lang": "ru",
+          "embed": false,
+          "title": {
+            "ru": "Положение ALASH WINTER CUP 2027",
+            "kz": "ALASH WINTER CUP 2027 жарысы туралы ереже",
+            "en": "ALASH WINTER CUP 2027 Regulations"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "heading",
+      "level": 2,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "Соревновательные категории",
+        "kz": "Жарыс санаттары",
+        "en": "Competition categories"
+      }
+    },
+    {
+      "id": "b10",
+      "type": "text",
+      "html": {
+        "ru": "<p>В рамках ALASH WINTER CUP 2027 предусмотрено <b>9 соревновательных категорий</b>:</p><ol><li>Любители — мужчины.</li><li>Любители — женщины.</li><li>Intermediate — мужчины.</li><li>Intermediate — женщины.</li><li>Masters 35+ — мужчины.</li><li>Masters 45+ — мужчины.</li><li>Masters 45+ — женщины.</li><li>TEAM MM/ЖЖ.</li><li>Hybrid Athlete — мужчины и женщины.</li></ol>",
+        "kz": "<p>ALASH WINTER CUP 2027 аясында <b>9 жарыс санаты</b> қарастырылған:</p><ol><li>Әуесқойлар — ерлер.</li><li>Әуесқойлар — әйелдер.</li><li>Intermediate — ерлер.</li><li>Intermediate — әйелдер.</li><li>Masters 35+ — ерлер.</li><li>Masters 45+ — ерлер.</li><li>Masters 45+ — әйелдер.</li><li>TEAM ЕЕ/ӘӘ.</li><li>Hybrid Athlete — ерлер мен әйелдер.</li></ol>",
+        "en": "<p>ALASH WINTER CUP 2027 features <b>9 competition categories</b>:</p><ol><li>Amateurs (Scaled) — men.</li><li>Amateurs (Scaled) — women.</li><li>Intermediate — men.</li><li>Intermediate — women.</li><li>Masters 35+ — men.</li><li>Masters 45+ — men.</li><li>Masters 45+ — women.</li><li>TEAM MMWW.</li><li>Hybrid Athlete — men and women.</li></ol>"
+      }
+    },
+    {
+      "id": "b11",
+      "type": "image",
+      "src": "/images/cms/comp-20261126-7ug8/5202027057519468645-iuqk.webp",
+      "th": "/images/cms/comp-20261126-7ug8/5202027057519468645-iuqk.webp",
+      "w": 1122,
+      "h": 1402,
+      "size": 75,
+      "align": "center",
+      "round": true,
+      "link": "",
+      "caption": {
+        "ru": "Категории ALASH WINTER CUP 2027",
+        "kz": "ALASH WINTER CUP 2027 санаттары",
+        "en": "ALASH WINTER CUP 2027 categories"
+      }
+    },
+    {
+      "id": "b12",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "1. ЛЮБИТЕЛИ — МУЖЧИНЫ",
+        "kz": "1. ӘУЕСҚОЙЛАР — ЕРЛЕР",
+        "en": "1. AMATEURS (SCALED) — MEN"
+      }
+    },
+    {
+      "id": "b13",
+      "type": "text",
+      "html": {
+        "ru": "<p>Категория предназначена для мужчин начального и среднего уровня подготовки, владеющих базовыми навыками функционального многоборья и имеющих опыт регулярных тренировок.</p><p>Участники должны быть способны выполнять умеренный объём соревновательной работы с лёгкими и средними свободными весами.</p><p><b>Требования к участникам:</b></p><ul><li>Регулярный тренировочный стаж — не менее 1 года.</li><li>Наличие базовых навыков функционального многоборья.</li><li>Допускаются спортсмены, впервые принимающие участие в соревнованиях, а также атлеты с опытом выступлений на любительском уровне.</li><li>Не допускаются атлеты, ранее занимавшие 1–3-е места в данной или аналогичных категориях на соревнованиях под эгидой КФФМ или IF3, за исключением региональных соревнований.</li><li>Не допускаются атлеты, ранее выступавшие в категориях Intermediate и RX.</li></ul>",
+        "kz": "<p>Санат функционалдық көпсайыстың базалық дағдыларын меңгерген және тұрақты жаттығу тәжірибесі бар бастапқы және орташа дайындық деңгейіндегі ерлерге арналған.</p><p>Қатысушылар жеңіл және орташа еркін салмақтармен орташа көлемдегі жарыс жұмысын орындай алуы тиіс.</p><p><b>Қатысушыларға қойылатын талаптар:</b></p><ul><li>Тұрақты жаттығу өтілі — кемінде 1 жыл.</li><li>Функционалдық көпсайыстың базалық дағдыларының болуы.</li><li>Жарысқа алғаш рет қатысатын спортшылар, сондай-ақ әуесқойлар деңгейінде өнер көрсету тәжірибесі бар атлеттер жіберіледі.</li><li>КФФМ немесе IF3 қамқорлығымен өтетін жарыстарда осы немесе ұқсас санаттарда бұрын 1–3-орындарды иеленген атлеттер жіберілмейді, өңірлік жарыстарды қоспағанда.</li><li>Бұрын Intermediate және RX санаттарында өнер көрсеткен атлеттер жіберілмейді.</li></ul>",
+        "en": "<p>This category is for men of beginner and intermediate level who have basic functional fitness skills and regular training experience.</p><p>Participants must be able to perform a moderate volume of competition work with light and medium free weights.</p><p><b>Requirements for participants:</b></p><ul><li>Regular training experience of at least 1 year.</li><li>Basic functional fitness skills.</li><li>First-time competitors and athletes with amateur-level competition experience are eligible.</li><li>Athletes who previously placed 1st–3rd in this or similar categories at competitions under the auspices of KFFM or iF3 are not eligible, except for regional competitions.</li><li>Athletes who previously competed in the Intermediate and RX categories are not eligible.</li></ul>"
+      }
+    },
+    {
+      "id": "b14",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "2. ЛЮБИТЕЛИ — ЖЕНЩИНЫ",
+        "kz": "2. ӘУЕСҚОЙЛАР — ӘЙЕЛДЕР",
+        "en": "2. AMATEURS (SCALED) — WOMEN"
+      }
+    },
+    {
+      "id": "b15",
+      "type": "text",
+      "html": {
+        "ru": "<p>Категория предназначена для женщин начального и среднего уровня подготовки, владеющих базовыми навыками функционального многоборья и имеющих опыт регулярных тренировок.</p><p>Участницы должны быть способны выполнять умеренный объём соревновательной работы с лёгкими и средними свободными весами.</p><p><b>Требования к участницам:</b></p><ul><li>Регулярный тренировочный стаж — не менее 1 года.</li><li>Наличие базовых навыков функционального многоборья.</li><li>Допускаются начинающие спортсменки и участницы с опытом выступлений на любительском уровне.</li><li>Не допускаются спортсменки, ранее занимавшие 1–3-е места в данной или аналогичных категориях на соревнованиях под эгидой КФФМ или IF3, за исключением региональных соревнований.</li><li>Не допускаются спортсменки, ранее выступавшие в категориях Intermediate и RX.</li></ul>",
+        "kz": "<p>Санат функционалдық көпсайыстың базалық дағдыларын меңгерген және тұрақты жаттығу тәжірибесі бар бастапқы және орташа дайындық деңгейіндегі әйелдерге арналған.</p><p>Қатысушы әйелдер жеңіл және орташа еркін салмақтармен орташа көлемдегі жарыс жұмысын орындай алуы тиіс.</p><p><b>Қатысушы әйелдерге қойылатын талаптар:</b></p><ul><li>Тұрақты жаттығу өтілі — кемінде 1 жыл.</li><li>Функционалдық көпсайыстың базалық дағдыларының болуы.</li><li>Бастаушы спортшы әйелдер мен әуесқойлар деңгейінде өнер көрсету тәжірибесі бар қатысушылар жіберіледі.</li><li>КФФМ немесе IF3 қамқорлығымен өтетін жарыстарда осы немесе ұқсас санаттарда бұрын 1–3-орындарды иеленген спортшы әйелдер жіберілмейді, өңірлік жарыстарды қоспағанда.</li><li>Бұрын Intermediate және RX санаттарында өнер көрсеткен спортшы әйелдер жіберілмейді.</li></ul>",
+        "en": "<p>This category is for women of beginner and intermediate level who have basic functional fitness skills and regular training experience.</p><p>Participants must be able to perform a moderate volume of competition work with light and medium free weights.</p><p><b>Requirements for participants:</b></p><ul><li>Regular training experience of at least 1 year.</li><li>Basic functional fitness skills.</li><li>Beginner athletes and participants with amateur-level competition experience are eligible.</li><li>Athletes who previously placed 1st–3rd in this or similar categories at competitions under the auspices of KFFM or iF3 are not eligible, except for regional competitions.</li><li>Athletes who previously competed in the Intermediate and RX categories are not eligible.</li></ul>"
+      }
+    },
+    {
+      "id": "b16",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "3. INTERMEDIATE — МУЖЧИНЫ",
+        "kz": "3. INTERMEDIATE — ЕРЛЕР",
+        "en": "3. INTERMEDIATE — MEN"
+      }
+    },
+    {
+      "id": "b17",
+      "type": "text",
+      "html": {
+        "ru": "<p>Категория предназначена для мужчин среднего уровня подготовки, владеющих основными навыками функционального многоборья, включая гимнастические элементы, работу со свободными весами и циклические упражнения.</p><p>Участники должны быть способны выполнять средний и повышенный объём соревновательной работы с умеренными и значительными свободными весами.</p><p><b>Требования к участникам:</b></p><ul><li>Тренировочный стаж — не менее 3 лет.</li><li>Наличие опыта регулярных тренировок и участия в соревнованиях.</li><li>Владение основными гимнастическими, силовыми и функциональными навыками.</li><li>Не допускаются атлеты, ранее занимавшие 1–3-е места в данной или аналогичных категориях на соревнованиях под эгидой КФФМ или IF3.</li><li>Не допускаются атлеты, регулярно выступающие в категории RX и аналогичных категориях высокого уровня.</li></ul>",
+        "kz": "<p>Санат гимнастикалық элементтерді, еркін салмақпен жұмысты және циклдік жаттығуларды қоса алғанда, функционалдық көпсайыстың негізгі дағдыларын меңгерген орташа дайындық деңгейіндегі ерлерге арналған.</p><p>Қатысушылар орташа және айтарлықтай еркін салмақтармен орташа және жоғары көлемдегі жарыс жұмысын орындай алуы тиіс.</p><p><b>Қатысушыларға қойылатын талаптар:</b></p><ul><li>Жаттығу өтілі — кемінде 3 жыл.</li><li>Тұрақты жаттығу және жарыстарға қатысу тәжірибесінің болуы.</li><li>Негізгі гимнастикалық, күштік және функционалдық дағдыларды меңгеру.</li><li>КФФМ немесе IF3 қамқорлығымен өтетін жарыстарда осы немесе ұқсас санаттарда бұрын 1–3-орындарды иеленген атлеттер жіберілмейді.</li><li>RX және осыған ұқсас жоғары деңгейлі санаттарда тұрақты өнер көрсететін атлеттер жіберілмейді.</li></ul>",
+        "en": "<p>This category is for men of intermediate level who have the core functional fitness skills, including gymnastic elements, work with free weights and cyclical exercises.</p><p>Participants must be able to perform a medium and increased volume of competition work with moderate and significant free weights.</p><p><b>Requirements for participants:</b></p><ul><li>Training experience of at least 3 years.</li><li>Regular training and competition experience.</li><li>Command of the core gymnastic, strength and functional skills.</li><li>Athletes who previously placed 1st–3rd in this or similar categories at competitions under the auspices of KFFM or iF3 are not eligible.</li><li>Athletes who regularly compete in the RX category and similar high-level categories are not eligible.</li></ul>"
+      }
+    },
+    {
+      "id": "b18",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "4. INTERMEDIATE — ЖЕНЩИНЫ",
+        "kz": "4. INTERMEDIATE — ӘЙЕЛДЕР",
+        "en": "4. INTERMEDIATE — WOMEN"
+      }
+    },
+    {
+      "id": "b19",
+      "type": "text",
+      "html": {
+        "ru": "<p>Категория предназначена для женщин среднего уровня подготовки, владеющих основными навыками функционального многоборья, включая гимнастические элементы, работу со свободными весами и циклические упражнения.</p><p>Участницы должны быть способны выполнять средний и повышенный объём соревновательной работы с умеренными свободными весами.</p><p><b>Требования к участницам:</b></p><ul><li>Тренировочный стаж — не менее 3 лет.</li><li>Наличие опыта регулярных тренировок и участия в соревнованиях.</li><li>Владение основными гимнастическими, силовыми и функциональными навыками.</li><li>Не допускаются спортсменки, ранее занимавшие 1–3-е места в данной или аналогичных категориях на соревнованиях под эгидой КФФМ или IF3.</li><li>Не допускаются спортсменки, регулярно выступающие в категории RX и аналогичных категориях высокого уровня.</li></ul>",
+        "kz": "<p>Санат гимнастикалық элементтерді, еркін салмақпен жұмысты және циклдік жаттығуларды қоса алғанда, функционалдық көпсайыстың негізгі дағдыларын меңгерген орташа дайындық деңгейіндегі әйелдерге арналған.</p><p>Қатысушы әйелдер орташа еркін салмақтармен орташа және жоғары көлемдегі жарыс жұмысын орындай алуы тиіс.</p><p><b>Қатысушы әйелдерге қойылатын талаптар:</b></p><ul><li>Жаттығу өтілі — кемінде 3 жыл.</li><li>Тұрақты жаттығу және жарыстарға қатысу тәжірибесінің болуы.</li><li>Негізгі гимнастикалық, күштік және функционалдық дағдыларды меңгеру.</li><li>КФФМ немесе IF3 қамқорлығымен өтетін жарыстарда осы немесе ұқсас санаттарда бұрын 1–3-орындарды иеленген спортшы әйелдер жіберілмейді.</li><li>RX және осыған ұқсас жоғары деңгейлі санаттарда тұрақты өнер көрсететін спортшы әйелдер жіберілмейді.</li></ul>",
+        "en": "<p>This category is for women of intermediate level who have the core functional fitness skills, including gymnastic elements, work with free weights and cyclical exercises.</p><p>Participants must be able to perform a medium and increased volume of competition work with moderate free weights.</p><p><b>Requirements for participants:</b></p><ul><li>Training experience of at least 3 years.</li><li>Regular training and competition experience.</li><li>Command of the core gymnastic, strength and functional skills.</li><li>Athletes who previously placed 1st–3rd in this or similar categories at competitions under the auspices of KFFM or iF3 are not eligible.</li><li>Athletes who regularly compete in the RX category and similar high-level categories are not eligible.</li></ul>"
+      }
+    },
+    {
+      "id": "b20",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "5. MASTERS 35+ — МУЖЧИНЫ",
+        "kz": "5. MASTERS 35+ — ЕРЛЕР",
+        "en": "5. MASTERS 35+ — MEN"
+      }
+    },
+    {
+      "id": "b21",
+      "type": "text",
+      "html": {
+        "ru": "<p>Категория предназначена для мужчин в возрасте от 35 лет, обладающих хорошим уровнем физической подготовки и владеющих основными и продвинутыми навыками функционального многоборья.</p><p>Соревновательные комплексы могут включать гимнастические элементы, тяжелоатлетические упражнения и работу со значительными свободными весами.</p><p><b>Требования к участникам:</b></p><ul><li>Возраст — 35 лет и старше.</li><li>Тренировочный стаж — не менее 3 лет.</li><li>Опыт регулярных тренировок и участия в соревнованиях.</li><li>Возраст участника определяется на дату проведения турнира.</li></ul>",
+        "kz": "<p>Санат 35 жастан бастап ерлерге арналған: олардың физикалық дайындық деңгейі жақсы және функционалдық көпсайыстың негізгі әрі жетілдірілген дағдыларын меңгерген.</p><p>Жарыс кешендері гимнастикалық элементтерді, ауыр атлетика жаттығуларын және айтарлықтай еркін салмақтармен жұмысты қамтуы мүмкін.</p><p><b>Қатысушыларға қойылатын талаптар:</b></p><ul><li>Жасы — 35 және одан жоғары.</li><li>Жаттығу өтілі — кемінде 3 жыл.</li><li>Тұрақты жаттығу және жарыстарға қатысу тәжірибесі.</li><li>Қатысушының жасы турнир өтетін күнге есептеледі.</li></ul>",
+        "en": "<p>This category is for men aged 35 and over who have a good level of physical fitness and command of the core and advanced functional fitness skills.</p><p>Competition workouts may include gymnastic elements, weightlifting exercises and work with significant free weights.</p><p><b>Requirements for participants:</b></p><ul><li>Age: 35 and over.</li><li>Training experience of at least 3 years.</li><li>Regular training and competition experience.</li><li>Age is determined on the date of the tournament.</li></ul>"
+      }
+    },
+    {
+      "id": "b22",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "6. MASTERS 45+ — МУЖЧИНЫ",
+        "kz": "6. MASTERS 45+ — ЕРЛЕР",
+        "en": "6. MASTERS 45+ — MEN"
+      }
+    },
+    {
+      "id": "b23",
+      "type": "text",
+      "html": {
+        "ru": "<p>Категория предназначена для мужчин в возрасте от 45 лет, имеющих устойчивый тренировочный опыт и хорошую физическую подготовку.</p><p>Участники должны владеть основными навыками функционального многоборья и быть способны выполнять соревновательную работу среднего и повышенного объёма с учётом возрастных особенностей.</p><p><b>Требования к участникам:</b></p><ul><li>Возраст — 45 лет и старше.</li><li>Регулярный тренировочный стаж — не менее 2 лет.</li><li>Владение основными навыками функционального многоборья.</li><li>Соревновательная нагрузка и используемые веса определяются с учётом возрастной группы.</li><li>Возраст участника определяется на дату проведения турнира.</li></ul>",
+        "kz": "<p>Санат 45 жастан бастап ерлерге арналған: олардың жаттығу тәжірибесі тұрақты және физикалық дайындығы жақсы.</p><p>Қатысушылар функционалдық көпсайыстың негізгі дағдыларын меңгеріп, жас ерекшеліктерін ескере отырып, орташа және жоғары көлемдегі жарыс жұмысын орындай алуы тиіс.</p><p><b>Қатысушыларға қойылатын талаптар:</b></p><ul><li>Жасы — 45 және одан жоғары.</li><li>Тұрақты жаттығу өтілі — кемінде 2 жыл.</li><li>Функционалдық көпсайыстың негізгі дағдыларын меңгеру.</li><li>Жарыс жүктемесі мен пайдаланылатын салмақтар жас тобын ескере отырып анықталады.</li><li>Қатысушының жасы турнир өтетін күнге есептеледі.</li></ul>",
+        "en": "<p>This category is for men aged 45 and over who have solid training experience and good physical fitness.</p><p>Participants must have the core functional fitness skills and be able to perform a medium and increased volume of competition work, taking age-related factors into account.</p><p><b>Requirements for participants:</b></p><ul><li>Age: 45 and over.</li><li>Regular training experience of at least 2 years.</li><li>Command of the core functional fitness skills.</li><li>The competition load and the weights used are determined according to the age group.</li><li>Age is determined on the date of the tournament.</li></ul>"
+      }
+    },
+    {
+      "id": "b24",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "7. MASTERS 45+ — ЖЕНЩИНЫ",
+        "kz": "7. MASTERS 45+ — ӘЙЕЛДЕР",
+        "en": "7. MASTERS 45+ — WOMEN"
+      }
+    },
+    {
+      "id": "b25",
+      "type": "text",
+      "html": {
+        "ru": "<p>Категория предназначена для женщин в возрасте от 45 лет, имеющих регулярный тренировочный опыт и хорошую физическую подготовку.</p><p>Участницы должны владеть основными навыками функционального многоборья и быть способны выполнять соревновательную работу среднего объёма с учётом возрастных особенностей.</p><p>Соревновательные комплексы могут включать гимнастические упражнения, функциональные движения и работу со свободными весами лёгкой и средней интенсивности.</p><p><b>Требования к участницам:</b></p><ul><li>Возраст — 45 лет и старше.</li><li>Регулярный тренировочный стаж — не менее 2 лет.</li><li>Владение основными навыками функционального многоборья.</li><li>Соревновательная нагрузка и используемые веса определяются с учётом возрастной группы.</li><li>Возраст участницы определяется на дату проведения турнира.</li></ul>",
+        "kz": "<p>Санат 45 жастан бастап әйелдерге арналған: олардың жаттығу тәжірибесі тұрақты және физикалық дайындығы жақсы.</p><p>Қатысушы әйелдер функционалдық көпсайыстың негізгі дағдыларын меңгеріп, жас ерекшеліктерін ескере отырып, орташа көлемдегі жарыс жұмысын орындай алуы тиіс.</p><p>Жарыс кешендері гимнастикалық жаттығуларды, функционалдық қозғалыстарды және жеңіл мен орташа қарқындылықтағы еркін салмақтармен жұмысты қамтуы мүмкін.</p><p><b>Қатысушы әйелдерге қойылатын талаптар:</b></p><ul><li>Жасы — 45 және одан жоғары.</li><li>Тұрақты жаттығу өтілі — кемінде 2 жыл.</li><li>Функционалдық көпсайыстың негізгі дағдыларын меңгеру.</li><li>Жарыс жүктемесі мен пайдаланылатын салмақтар жас тобын ескере отырып анықталады.</li><li>Қатысушының жасы турнир өтетін күнге есептеледі.</li></ul>",
+        "en": "<p>This category is for women aged 45 and over who have regular training experience and good physical fitness.</p><p>Participants must have the core functional fitness skills and be able to perform a medium volume of competition work, taking age-related factors into account.</p><p>Competition workouts may include gymnastic exercises, functional movements and work with free weights of light and medium intensity.</p><p><b>Requirements for participants:</b></p><ul><li>Age: 45 and over.</li><li>Regular training experience of at least 2 years.</li><li>Command of the core functional fitness skills.</li><li>The competition load and the weights used are determined according to the age group.</li><li>Age is determined on the date of the tournament.</li></ul>"
+      }
+    },
+    {
+      "id": "b26",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "8. TEAM MM/ЖЖ",
+        "kz": "8. TEAM ЕЕ/ӘӘ",
+        "en": "8. TEAM MMWW"
+      }
+    },
+    {
+      "id": "b27",
+      "type": "text",
+      "html": {
+        "ru": "<p>Командная категория, в которой каждая команда состоит из четырёх участников: двух мужчин и двух женщин.</p><p>Участники должны владеть большинством основных навыков функционального многоборья, эффективно работать индивидуально и в команде, распределять нагрузку и взаимодействовать при выполнении соревновательных комплексов.</p><p>Команды должны быть готовы к выполнению значительного объёма соревновательной работы с умеренными и значительными свободными весами.</p><p><b>Требования к участникам:</b></p><ul><li>Состав команды — 2 мужчины и 2 женщины.</li><li>Регулярный тренировочный стаж каждого участника — не менее 3 лет.</li><li>Наличие опыта регулярных тренировок и достаточного уровня физической подготовки.</li><li>К участию допускаются исключительно граждане Республики Казахстан.</li></ul><p><b>Квалификация на чемпионат мира</b></p><p>Команда-победитель получит квалификационный слот на Чемпионат мира и возможность представить Республику Казахстан на международном уровне.</p><p><b>Дополнительные условия:</b></p><ul><li>Участие в категории предусматривает специальный промокод.</li><li>Если минимальное количество заявленных команд не будет достигнуто, организаторы оставляют за собой право отменить данную категорию.</li></ul>",
+        "kz": "<p>Командалық санат: әр команда төрт қатысушыдан тұрады — екі ер адам және екі әйел.</p><p>Қатысушылар функционалдық көпсайыстың негізгі дағдыларының көпшілігін меңгеруі, жеке де, командада да тиімді жұмыс істеуі, жүктемені бөлуі және жарыс кешендерін орындау кезінде өзара әрекеттесуі тиіс.</p><p>Командалар орташа және айтарлықтай еркін салмақтармен жарыс жұмысының едәуір көлемін орындауға дайын болуы тиіс.</p><p><b>Қатысушыларға қойылатын талаптар:</b></p><ul><li>Команда құрамы — 2 ер адам және 2 әйел.</li><li>Әр қатысушының тұрақты жаттығу өтілі — кемінде 3 жыл.</li><li>Тұрақты жаттығу тәжірибесі мен жеткілікті физикалық дайындық деңгейінің болуы.</li><li>Қатысуға тек Қазақстан Республикасының азаматтары жіберіледі.</li></ul><p><b>Әлем чемпионатына іріктеу</b></p><p>Жеңімпаз команда әлем чемпионатына жолдама алады және Қазақстан Республикасын халықаралық деңгейде ұсына алады.</p><p><b>Қосымша шарттар:</b></p><ul><li>Санатқа қатысу арнайы промокодты көздейді.</li><li>Егер өтінім берген командалардың ең аз саны жиналмаса, ұйымдастырушылар осы санатты жоюға құқылы.</li></ul>",
+        "en": "<p>A team category in which each team consists of four athletes: two men and two women.</p><p>Participants must have most of the core functional fitness skills, work effectively both individually and as a team, share the workload and cooperate during competition workouts.</p><p>Teams must be ready to perform a significant volume of competition work with moderate and significant free weights.</p><p><b>Requirements for participants:</b></p><ul><li>Team composition: 2 men and 2 women.</li><li>Regular training experience of each team member of at least 3 years.</li><li>Regular training experience and a sufficient level of physical fitness.</li><li>Only citizens of the Republic of Kazakhstan are eligible to take part.</li></ul><p><b>Qualification for the World Championship</b></p><p>The winning team will receive a qualification slot for the World Championship and the opportunity to represent the Republic of Kazakhstan internationally.</p><p><b>Additional conditions:</b></p><ul><li>Participation in this category requires a special promo code.</li><li>If the minimum number of registered teams is not reached, the organizers reserve the right to cancel this category.</li></ul>"
+      }
+    },
+    {
+      "id": "b28",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "9. HYBRID ATHLETE — МУЖЧИНЫ И ЖЕНЩИНЫ",
+        "kz": "9. HYBRID ATHLETE — ЕРЛЕР МЕН ӘЙЕЛДЕР",
+        "en": "9. HYBRID ATHLETE — MEN AND WOMEN"
+      }
+    },
+    {
+      "id": "b29",
+      "type": "text",
+      "html": {
+        "ru": "<p>Новая категория ALASH WINTER CUP 2027 для атлетов, сочетающих силовую подготовку, функциональную выносливость, скорость и высокую работоспособность.</p><p>Участники должны обладать хорошей общей физической подготовкой и быть способны выполнять продолжительную циклическую и силовую нагрузку, демонстрируя эффективность работы в условиях физического утомления.</p><p>Соревновательные комплексы могут включать:</p><ul><li>Бег.</li><li>Силовые упражнения.</li><li>Функциональные движения.</li><li>Работу с дополнительным оборудованием.</li></ul><p><b>Требования к участникам:</b></p><ul><li>Категория открыта для мужчин и женщин.</li><li>Регулярный тренировочный стаж — не менее 1 года.</li><li>Наличие опыта систематической физической подготовки.</li><li>Способность выполнять продолжительную циклическую и силовую нагрузку.</li><li>Уровень нагрузки и используемые веса определяются регламентом соревнований.</li></ul>",
+        "kz": "<p>ALASH WINTER CUP 2027-нің жаңа санаты — күштік дайындықты, функционалдық төзімділікті, жылдамдықты және жоғары жұмысқа қабілеттілікті ұштастыратын атлеттерге арналған.</p><p>Қатысушылардың жалпы физикалық дайындығы жақсы болуы және ұзақ циклдік әрі күштік жүктемені орындай алуы, физикалық шаршау жағдайында жұмыс тиімділігін көрсетуі тиіс.</p><p>Жарыс кешендері мыналарды қамтуы мүмкін:</p><ul><li>Жүгіру.</li><li>Күштік жаттығулар.</li><li>Функционалдық қозғалыстар.</li><li>Қосымша жабдықпен жұмыс.</li></ul><p><b>Қатысушыларға қойылатын талаптар:</b></p><ul><li>Санат ерлер мен әйелдерге ашық.</li><li>Тұрақты жаттығу өтілі — кемінде 1 жыл.</li><li>Жүйелі физикалық дайындық тәжірибесінің болуы.</li><li>Ұзақ циклдік және күштік жүктемені орындау қабілеті.</li><li>Жүктеме деңгейі мен пайдаланылатын салмақтар жарыс регламентімен анықталады.</li></ul>",
+        "en": "<p>A new ALASH WINTER CUP 2027 category for athletes who combine strength training, functional endurance, speed and high work capacity.</p><p>Participants must have good general physical fitness and be able to sustain prolonged cyclical and strength work, showing effective performance under physical fatigue.</p><p>Competition workouts may include:</p><ul><li>Running.</li><li>Strength exercises.</li><li>Functional movements.</li><li>Work with additional equipment.</li></ul><p><b>Requirements for participants:</b></p><ul><li>The category is open to men and women.</li><li>Regular training experience of at least 1 year.</li><li>Experience of systematic physical training.</li><li>The ability to sustain prolonged cyclical and strength work.</li><li>The load level and the weights used are set by the competition rules.</li></ul>"
+      }
+    },
+    {
+      "id": "b30",
+      "type": "heading",
+      "level": 2,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "Правила выбора соревновательной категории",
+        "kz": "Жарыс санатын таңдау ережелері",
+        "en": "Rules for choosing a category"
+      }
+    },
+    {
+      "id": "b31",
+      "type": "text",
+      "html": {
+        "ru": "<p>Для обеспечения честной спортивной конкуренции и равных условий для всех участников ALASH WINTER CUP 2027 устанавливаются следующие правила перехода между категориями.</p>",
+        "kz": "<p>Әділ спорттық бәсекелестікті және ALASH WINTER CUP 2027 барлық қатысушылары үшін тең жағдайды қамтамасыз ету мақсатында санаттар арасында ауысудың мынадай ережелері белгіленеді.</p>",
+        "en": "<p>To ensure fair sporting competition and equal conditions for all ALASH WINTER CUP 2027 participants, the following rules for moving between categories apply.</p>"
+      }
+    },
+    {
+      "id": "b32",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "Правило перехода в следующую категорию",
+        "kz": "Келесі санатқа өту ережесі",
+        "en": "Moving up to the next category"
+      }
+    },
+    {
+      "id": "b33",
+      "type": "text",
+      "html": {
+        "ru": "<p>Атлеты, ранее занимавшие 1–3-е места в определённой категории, обязаны переходить в следующую, более высокую категорию.</p>",
+        "kz": "<p>Белгілі бір санатта 1–3-орындарды иеленген атлеттер келесі, неғұрлым жоғары санатқа өтуге міндетті.</p>",
+        "en": "<p>Athletes who previously placed 1st–3rd in a given category must move up to the next, higher category.</p>"
+      }
+    },
+    {
+      "id": "b34",
+      "type": "callout",
+      "style": "light",
+      "align": "center",
+      "html": {
+        "ru": "<p><b>Пример:</b> если спортсмен занимал призовое место (1–3) в категории Scaled, на ALASH WINTER CUP 2027 он должен выступать в категории Intermediate.</p>",
+        "kz": "<p><b>Мысалы:</b> спортшы Scaled санатында жүлделі орынды (1–3) иеленген болса, ALASH WINTER CUP 2027 жарысында ол Intermediate санатында өнер көрсетуі тиіс.</p>",
+        "en": "<p><b>Example:</b> if an athlete placed in the top three (1st–3rd) in the Scaled category, at ALASH WINTER CUP 2027 they must compete in the Intermediate category.</p>"
+      }
+    },
+    {
+      "id": "b35",
+      "type": "text",
+      "html": {
+        "ru": "<p>Данное правило распространяется на все мужские категории, за исключением категорий Masters.</p>",
+        "kz": "<p>Бұл ереже Masters санаттарынан басқа барлық ерлер санаттарына қолданылады.</p>",
+        "en": "<p>This rule applies to all men’s categories except the Masters categories.</p>"
+      }
+    },
+    {
+      "id": "b36",
+      "type": "heading",
+      "level": 3,
+      "align": "left",
+      "color": "",
+      "text": {
+        "ru": "Ответственность за достоверность спортивных результатов",
+        "kz": "Спорттық нәтижелердің дұрыстығы үшін жауапкершілік",
+        "en": "Responsibility for the accuracy of athletic records"
+      }
+    },
+    {
+      "id": "b37",
+      "type": "text",
+      "html": {
+        "ru": "<p>При выявлении факта намеренного сокрытия предыдущих спортивных результатов или регистрации в категории, не соответствующей уровню подготовки атлета, организаторы оставляют за собой право отказать в допуске к соревнованиям либо дисквалифицировать участника на любом этапе турнира.</p><p>Организаторы оставляют за собой право проверять спортивную историю участников.</p><p>Главная цель данных требований — обеспечить равные условия для всех спортсменов и создать честную, конкурентную и достойную спортивную борьбу.</p>",
+        "kz": "<p>Бұрынғы спорттық нәтижелерді әдейі жасыру немесе атлеттің дайындық деңгейіне сәйкес келмейтін санатта тіркелу фактісі анықталса, ұйымдастырушылар жарысқа жібермеуге немесе турнирдің кез келген кезеңінде қатысушыны жарыстан шеттетуге құқылы.</p><p>Ұйымдастырушылар қатысушылардың спорттық тарихын тексеруге құқылы.</p><p>Бұл талаптардың басты мақсаты — барлық спортшылар үшін тең жағдай жасау және әділ, бәсекеге қабілетті әрі лайықты спорттық күресті қамтамасыз ету.</p>",
+        "en": "<p>If intentional concealment of previous athletic results or registration in a category that does not match the athlete’s level is discovered, the organizers reserve the right to refuse entry to the competition or disqualify the participant at any stage of the tournament.</p><p>The organizers reserve the right to verify the athletic history of participants.</p><p>The main goal of these requirements is to ensure equal conditions for all athletes and to create fair, competitive and worthy sporting competition.</p>"
+      }
+    },
+    {
+      "id": "b38",
+      "type": "divider",
+      "style": "line",
+      "size": "m"
+    },
+    {
+      "id": "b39",
+      "type": "callout",
+      "style": "gold",
+      "align": "center",
+      "html": {
+        "ru": "<p><b>ALASH WINTER CUP 2027</b></p><p>23–24 января 2027 года | Астана, Казахстан</p><p><b>ONE TEAM. ONE FAMILY.</b></p>",
+        "kz": "<p><b>ALASH WINTER CUP 2027</b></p><p>2027 жылғы 23–24 қаңтар | Астана, Қазақстан</p><p><b>ONE TEAM. ONE FAMILY.</b></p>",
+        "en": "<p><b>ALASH WINTER CUP 2027</b></p><p>January 23–24, 2027 | Astana, Kazakhstan</p><p><b>ONE TEAM. ONE FAMILY.</b></p>"
+      }
+    }
+  ],
+  "dest": {
+    "competitions": true,
+    "home": true,
+    "news": true
+  },
+  "options": {
+    "page": true,
+    "directFile": false
+  },
+  "event": {
+    "from": "2027-01-23",
+    "to": "2027-01-24",
+    "place": {
+      "ru": "Астана",
+      "kz": "Астана",
+      "en": "Astana"
+    },
+    "status": "upcoming",
+    "regUrl": "",
+    "resultsUrl": ""
+  }
+}

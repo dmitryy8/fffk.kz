@@ -31,5 +31,9 @@
     <loc>https://www.functionalfitness.kz/federations</loc>
   </url>
   <!--CMS:sitemap:start-->
+  <url>
+    <loc>https://www.functionalfitness.kz/p/alash-winter-cup-2027</loc>
+    <lastmod>2026-11-26</lastmod>
+  </url>
 <!--CMS:sitemap:end-->
 </urlset>

@@ -206,6 +206,8 @@ const BLOCKS = {
         let img = imgTag(b.src, b.w, b.h, alt);
         const link = safeUrl(b.link);
         if (link) img = `<a href="${esc(link)}"${/^https?:/i.test(link) ? ' target="_blank" rel="noopener"' : ''}>${img}</a>`;
+        // без своей ссылки фото открывается на весь экран (афиши и схемы с мелким текстом)
+        else img = `<a class="cms-zoom" href="${esc(b.src)}" data-cms-lb="cms-imgs"${capAttrs(b.caption)}>${img}</a>`;
         const cap = plain(b.caption && Object.values(b.caption).join('')) ? `<figcaption class="cms-cap">${tri(b.caption)}</figcaption>` : '';
         return `<figure class="cms-b cms-img s${size} a-${al}${b.round === false ? '' : ' round'}">${img}${cap}</figure>`;
     },
@@ -484,8 +486,9 @@ function renderArticle(item) {
     }
 
     const c = item.cover;
+    const portrait = c && c.w && c.h && c.h > c.w * 1.05;
     const cover = c && c.full
-        ? `<figure class="cms-cover"><img src="${esc(c.full)}"${c.w && c.h ? ` width="${+c.w}" height="${+c.h}"` : ''} alt="${esc(pick(item.title, 'ru'))}" loading="eager" fetchpriority="high" decoding="async" class="no-loader"></figure>`
+        ? `<figure class="cms-cover${portrait ? ' portrait' : ''}"><img src="${esc(c.full)}"${c.w && c.h ? ` width="${+c.w}" height="${+c.h}"` : ''} alt="${esc(pick(item.title, 'ru'))}" loading="eager" fetchpriority="high" decoding="async" class="no-loader"></figure>`
         : '';
 
     const back = item.type === 'doc' ? ['/docs', UI.backDocs] : item.type === 'competition' ? ['/competitions', UI.backComp] : ['/news', UI.backNews];

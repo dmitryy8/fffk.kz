@@ -80,6 +80,8 @@ html[lang="en"] .cms-l.en { display: contents; }
     border-radius: 14px;
     box-shadow: 0 16px 40px rgba(11, 99, 183, 0.18);
 }
+/* вертикальная афиша: не растягиваем на всю ширину, а показываем по центру целиком */
+.cms-cover.portrait img { width: auto; max-width: 100%; max-height: min(84vh, 880px); margin-inline: auto; }
 
 .cms-body > * + * { margin-top: 24px; }
 
@@ -118,6 +120,12 @@ html[lang="en"] .cms-l.en { display: contents; }
 .cms-h { margin: 0; line-height: 1.25; font-weight: 800; color: var(--primary-color, #0b63b7); overflow-wrap: anywhere; }
 h2.cms-h { font-size: clamp(1.3rem, 2.2vw, 1.7rem); margin-top: 18px; }
 h3.cms-h { font-size: clamp(1.1rem, 1.8vw, 1.3rem); margin-top: 10px; }
+/* заголовок открывает раздел: больше воздуха сверху, ближе к своему тексту снизу */
+.cms-body > h2.cms-h { margin-top: 48px; }
+.cms-body > h3.cms-h { margin-top: 36px; }
+.cms-body > .cms-h + * { margin-top: 14px; }
+.cms-body > .cms-h + .cms-h { margin-top: 12px; }
+.cms-body > .cms-h:first-child { margin-top: 0; }
 .cms-align-left { text-align: left; }
 .cms-align-center { text-align: center; }
 .cms-align-right { text-align: right; }
@@ -125,6 +133,7 @@ h3.cms-h { font-size: clamp(1.1rem, 1.8vw, 1.3rem); margin-top: 10px; }
 /* ---------- Изображение ---------- */
 .cms-img { margin: 0; }
 .cms-img img { display: block; width: 100%; height: auto; }
+.cms-img a.cms-zoom { display: block; cursor: zoom-in; }
 .cms-img.round img { border-radius: 14px; box-shadow: 0 12px 30px rgba(11, 99, 183, 0.15); }
 .cms-img.s25 { width: 25%; } .cms-img.s33 { width: 33.333%; } .cms-img.s50 { width: 50%; }
 .cms-img.s66 { width: 66.666%; } .cms-img.s75 { width: 75%; } .cms-img.s100 { width: 100%; }
@@ -227,7 +236,7 @@ h3.cms-h { font-size: clamp(1.1rem, 1.8vw, 1.3rem); margin-top: 10px; }
 .cms-callout .cms-rt a { color: inherit; }
 .cms-callout .cms-rt h2, .cms-callout .cms-rt h3 { color: inherit; margin-top: 0; }
 .cms-callout.blue { background: var(--gradient-1, linear-gradient(135deg, #0b63b7, #2b78b9)); color: #ffffff; }
-.cms-callout.gold { background: linear-gradient(135deg, #d4af37 0%, #c19b2e 100%); color: #ffffff; }
+.cms-callout.gold { background: linear-gradient(135deg, #d4af37 0%, #c19b2e 100%); color: #20180a; }
 .cms-callout.light { background: rgba(11, 99, 183, 0.07); border: 1px solid rgba(11, 99, 183, 0.18); color: var(--text-dark, #0b2340); text-align: left; }
 .cms-callout.dark { background: linear-gradient(135deg, #0b2340, #17406e); color: #ffffff; }
 .cms-callout.left { text-align: left; }
