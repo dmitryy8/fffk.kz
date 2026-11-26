@@ -1,0 +1,12 @@
+{
+  "name": "fffk-admin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Админка сайта КФФМ: конструктор новостей, документов, галереи и соревнований",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}

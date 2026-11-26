@@ -3,3 +3,7 @@
 # а GitHub вдобавок отклоняет файлы тяжелее 100 МБ.
 /images/IMG_*.JPG.jpeg
 /images/IMG_*.MOV
+
+# Админка: зависимости и временные файлы не нужны в репозитории
+/admin/node_modules/
+/admin/.tmp/
